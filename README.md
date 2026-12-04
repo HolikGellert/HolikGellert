@@ -83,8 +83,8 @@ My main areas of interest include:
 
 # 📊 GitHub Stats
 
-[![GitHub Stats](https://github.com/HolikGellert/HolikGellert/raw/main/profile/stats.svg)](https://github.com/HolikGellert/HolikGellert/blob/main/profile/stats.svg)
+![](https://github-readme-stats.shion.dev/api?username=HolikGellert&theme=aura&hide_border=true&include_all_commits=false&count_private=true)
 
-[![Most Used Languages](https://github.com/HolikGellert/HolikGellert/raw/main/profile/top-langs.svg)](https://github.com/HolikGellert/HolikGellert/blob/main/profile/top-langs.svg)
+![](https://streak-stats.demolab.com/?user=HolikGellert&theme=aura&hide_border=true)
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=HolikGellert&theme=aura&hide_border=true)](https://github.com/HolikGellert)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=HolikGellert&theme=aura&hide_border=true&layout=compact)
