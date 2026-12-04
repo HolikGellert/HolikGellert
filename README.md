@@ -85,6 +85,4 @@ My main areas of interest include:
 
 ![](https://github-readme-stats.shion.dev/api?username=HolikGellert&theme=aura&hide_border=true&include_all_commits=false&count_private=true)
 
-![](https://streak-stats.demolab.com/?user=HolikGellert&theme=aura&hide_border=true)
-
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=HolikGellert&theme=aura&hide_border=true&layout=compact)
