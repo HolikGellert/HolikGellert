@@ -26,17 +26,11 @@ My main areas of interest include:
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat&logo=gnu-bash&logoColor=white)
 
 ### Frameworks & Libraries
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=flat&logo=bootstrap&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=dotnet&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-white?style=flat&logo=opencv&logoColor=white)
 ![ROS](https://img.shields.io/badge/ROS-0A0FF9?style=flat&logo=ros&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FE4B4B?style=flat&logo=streamlit&logoColor=white)
 
 ### AI, Machine Learning & Data Science
@@ -58,8 +52,10 @@ My main areas of interest include:
 ![Apache Hive](https://img.shields.io/badge/Apache_Hive-FDEE21?style=flat&logo=apachehive&logoColor=black)
 
 ### Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 ### DevOps, Cloud & Tools
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
@@ -87,8 +83,8 @@ My main areas of interest include:
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=HolikGellert&theme=aura&hide_border=true&include_all_commits=false&count_private=true)
+[![GitHub Stats](https://github.com/HolikGellert/HolikGellert/raw/main/profile/stats.svg)](https://github.com/HolikGellert/HolikGellert/blob/main/profile/stats.svg)
 
-![](https://streak-stats.demolab.com/?user=HolikGellert&theme=aura&hide_border=true)
+[![Most Used Languages](https://github.com/HolikGellert/HolikGellert/raw/main/profile/top-langs.svg)](https://github.com/HolikGellert/HolikGellert/blob/main/profile/top-langs.svg)
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=HolikGellert&theme=aura&hide_border=true&layout=compact)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=HolikGellert&theme=aura&hide_border=true)](https://github.com/HolikGellert)
