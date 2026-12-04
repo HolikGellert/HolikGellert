@@ -83,8 +83,6 @@ My main areas of interest include:
 
 # 📊 GitHub Stats
 
-# 📊 GitHub Stats
+![GitHub Stats](./profile/stats.svg)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HolikGellert&theme=aura&hide_border=true&hide_rank=true&include_all_commits=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HolikGellert&theme=aura&hide_border=true&layout=compact)
+![Most Used Languages](./profile/top-langs.svg)
