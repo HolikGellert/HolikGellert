@@ -1,0 +1,43 @@
+
+name: Generate GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create profile directory
+        run: mkdir -p profile
+
+      - name: Generate GitHub Stats
+        run: |
+          curl -fL \
+            "https://github-readme-stats.shion.dev/api?username=HolikGellert&theme=aura&hide_border=true&include_all_commits=false&count_private=true" \
+            -o profile/stats.svg
+
+      - name: Generate Top Languages
+        run: |
+          curl -fL \
+            "https://github-readme-stats.shion.dev/api/top-langs/?username=HolikGellert&theme=aura&hide_border=true&layout=compact" \
+            -o profile/top-langs.svg
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/stats.svg profile/top-langs.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub statistics"
+            git push
+          fi
